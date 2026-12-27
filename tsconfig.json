@@ -8,6 +8,12 @@
       "DOM",
       "DOM.Iterable"
     ],
+    "types": [
+      "node",
+      "react",
+      "express",
+      "multer"
+    ],
     "skipLibCheck": true,
     /* Bundler mode */
     "moduleResolution": "Bundler",
